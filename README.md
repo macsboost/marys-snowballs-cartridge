@@ -1,6 +1,6 @@
 # Mary’s Snowballs • Evergreen Lane
 
-Encrypted Tilt Arcade cartridge 5.1.1 for desktop, mobile and immersive VR.
+Encrypted Tilt Arcade cartridge 5.1.2 for desktop, mobile and immersive VR.
 
 [Play on Tilt Arcade](https://tilt-arcade.com/p/macsboost/marys-snowballs-cartridge)
 
