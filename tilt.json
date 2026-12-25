@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "engine": "tilt-v3",
-  "version": "5.0.2",
+  "version": "5.1.0",
   "name": "Mary’s Snowballs • Evergreen Lane",
   "genre": "Snowball fight",
   "difficulty": "Medium",
@@ -34,16 +34,16 @@
   },
   "game": {
     "file": "game.zip",
-    "bytes": 3664750,
-    "sha256": "da593406f01d2b494d7a1f84eebffad8f65dd83ba573dcd383cba32ac9db1496",
+    "bytes": 3691223,
+    "sha256": "95636ff0194eb3ec1e3f38325c7714c7f55d58f5736d068820a938e670ff2406",
     "entry": "index.html"
   },
   "protection": {
     "mode": "aes-gcm-v1",
     "repoId": "1510572709",
-    "nonce": "b9948c4b0f5ec78bec5bfadd8a19127eb7bcae60ef023a51fc6d66067f0d31e7"
+    "nonce": "547ad21daffb83f5dbf0d20eb0037c08c1e3c834ff5187570660f1e8b5569d8d"
   },
-  "instructions": "Shoot START. Aim with pointer or arrows. Hold and release Space to throw. X shields, S ducks, E cycles gear and G selects gifts. Hit striped eaves twice. Spend stars on the truck or hit NEXT to bank them. In VR swing and release the trigger, raise the other arm to shield. Hold the Arcade gaze target to exit.",
+  "instructions": "Shoot START. Aim with pointer or arrows. Hold and release Space to throw. X or right-click shields, A and D lean, S ducks. On a phone, hold Shield and slide to lean or duck. E cycles gear and G selects gifts. Hit striped eaves twice. Spend stars on the truck or hit NEXT to bank them. In VR swing and release the trigger, raise the other arm to shield. Hold the Arcade gaze target to exit.",
   "attract": {
     "file": "attract.mp4",
     "bytes": 481845,
